@@ -35,7 +35,7 @@ export const createUser =  async (req, res) =>{
     }
 };
 
-export const upadateUser = async (req, res) => {
+export const updateUser = async (req, res) => {
     try{
         const { firstName, lastName, email,phone, userName, password } = req.body;
         const updatedUser = await User.findByIdAndUpdate(req.params.id, {firstName, lastName, email,phone, userName, password}, {

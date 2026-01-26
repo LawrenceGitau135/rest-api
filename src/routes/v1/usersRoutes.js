@@ -1,6 +1,6 @@
 import express from "express"
 
-import {getAllUsers, getUserById, createUser, upadateUser, deleteUser} from "../../contollers/UsersController.js"
+import {getAllUsers, getUserById, createUser, updateUser, deleteUser} from "../../contollers/UsersController.js"
 
 const router = express.Router();
 
@@ -11,7 +11,7 @@ router.get("/:id", getUserById);
 
 router.post("/", createUser);
 
-router.put("/:id", upadateUser);
+router.put("/:id", updateUser);
 
 router.delete("/:id", deleteUser);
 
